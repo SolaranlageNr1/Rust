@@ -1,1 +1,0 @@
-https://rust-production-b7ce3219.up.railway.app/
